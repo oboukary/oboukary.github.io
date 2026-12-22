@@ -1,22 +1,22 @@
 /* ============================================================
    Dashboard macro Burkina Faso — Design system
    Objectif : rendu « analytics premium », cohérent avec le site
-   (navy #023475 + Karla), sans casser le layout « fill » de bslib.
+   (papier crème, encre, vert + IBM Plex Sans), sans casser le layout « fill » de bslib.
    ============================================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500&display=swap');
 
 :root {
-  --bf-navy:      #023475;
-  --bf-navy-deep: #01234d;
-  --bf-ink:       #0f2d57;
-  --bf-slate:     #475569;
-  --bf-mute:      #64748b;
-  --bf-line:      #e7edf5;
-  --bf-page:      #eef2f8;
+  --bf-navy:      #1B4B3F;
+  --bf-navy-deep: #123529;
+  --bf-ink:       #1D1B16;
+  --bf-slate:     #403C32;
+  --bf-mute:      #565145;
+  --bf-line:      #D8D1BE;
+  --bf-page:      #FBF8EF;
   --bf-card:      #ffffff;
-  --bf-shadow:    0 1px 3px rgba(15, 45, 87, .05), 0 8px 24px rgba(15, 45, 87, .06);
-  --bf-shadow-hi: 0 6px 16px rgba(15, 45, 87, .10), 0 16px 40px rgba(15, 45, 87, .12);
+  --bf-shadow:    none;
+  --bf-shadow-hi: none;
 }
 
 /* ---- Typographie de marque ---- */
@@ -24,7 +24,7 @@
 .quarto-dashboard .card,
 .quarto-dashboard .bslib-value-box,
 .quarto-dashboard .navbar {
-  font-family: 'Karla', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-family: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
 
 /* ---- Fond de page : bleu-gris très clair pour faire respirer les cartes ---- */
@@ -39,10 +39,12 @@
    1. Deux barres de navigation distinctes
    ================================================================= */
 
-/* --- Navbar du site (navy) --- */
+/* --- Navbar du site --- */
 .navbar.navbar-expand-lg {
-  background-color: var(--bf-navy) !important;
-  box-shadow: 0 1px 0 rgba(255, 255, 255, .06) inset, 0 2px 12px rgba(2, 35, 77, .18);
+  background-color: var(--bf-page) !important;
+  border-top: 3px solid var(--bf-ink);
+  border-bottom: 1px solid var(--bf-ink);
+  box-shadow: 0 1px 0 transparent;
 }
 .navbar-brand .navbar-subtitle {
   display: block;
@@ -53,28 +55,34 @@
   line-height: 1.2;
   margin-top: 2px;
 }
+.navbar-expand-lg .navbar-title {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+.navbar-expand-lg .navbar-subtitle { font-family: 'IBM Plex Sans', Arial, sans-serif; letter-spacing: 0; }
 .navbar-expand-lg .navbar-brand,
 .navbar-expand-lg .navbar-brand .navbar-subtitle {
-  color: #ffffff !important;
+  color: var(--bf-ink) !important;
 }
 .navbar-expand-lg .nav-link {
-  color: rgba(255, 255, 255, 0.82) !important;
+  color: var(--bf-ink) !important;
   font-weight: 500;
   transition: color 200ms ease;
 }
 .navbar-expand-lg .nav-link:hover,
 .navbar-expand-lg .nav-link:focus,
 .navbar-expand-lg .nav-link.active {
-  color: #ffffff !important;
+  color: var(--bf-ink) !important;
 }
 .navbar-expand-lg .nav-link.active { font-weight: 600; }
 .navbar-expand-lg .navbar-nav .nav-link .bi,
 .navbar-expand-lg .quarto-navbar-tools a,
 .navbar-expand-lg #quarto-search .aa-DetachedSearchButton,
 .navbar-expand-lg .aa-DetachedSearchButtonIcon {
-  color: rgba(255, 255, 255, 0.85) !important;
+  color: var(--bf-ink) !important;
 }
-.navbar-expand-lg .quarto-navbar-tools a:hover { color: #ffffff !important; }
+.navbar-expand-lg .quarto-navbar-tools a:hover { color: var(--bf-ink) !important; }
 
 /* --- Onglets de page du dashboard (bandeau clair) --- */
 .navbar.slim {
@@ -109,12 +117,12 @@
 .navbar.slim .nav-link:hover,
 .navbar.slim .nav-link:focus {
   color: var(--bf-navy) !important;
-  background-color: #f1f5fb;
+  background-color: #F3EEDF;
 }
 .navbar.slim .nav-link.active {
   color: var(--bf-navy) !important;
   font-weight: 700;
-  background-color: #eaf1fb;
+  background-color: #F3EEDF;
 }
 
 /* =================================================================
@@ -122,7 +130,7 @@
    ================================================================= */
 .quarto-dashboard .card {
   border: 1px solid var(--bf-line);
-  border-radius: 14px;
+  border-radius: 0;
   background: var(--bf-card);
   box-shadow: var(--bf-shadow);
   overflow: hidden;
@@ -135,6 +143,7 @@
   letter-spacing: 0.005em;
   color: var(--bf-ink);
   padding: 0.7rem 1rem;
+  justify-content: flex-start;
 }
 /* léger filet d'accent à gauche de l'en-tête de carte */
 .quarto-dashboard .card > .card-header::before {
@@ -153,13 +162,12 @@
    ================================================================= */
 .quarto-dashboard .bslib-value-box {
   border: none !important;
-  border-radius: 16px;
+  border-radius: 0;
   box-shadow: var(--bf-shadow);
   overflow: hidden;
   transition: transform .22s ease, box-shadow .22s ease;
 }
 .quarto-dashboard .bslib-value-box:hover {
-  transform: translateY(-4px);
   box-shadow: var(--bf-shadow-hi);
 }
 .quarto-dashboard .bslib-value-box .value-box-area {
@@ -190,24 +198,13 @@
   font-size: 1.5rem;
 }
 
-/* Palette raffinée par catégorie (dégradé diagonal doux, texte blanc) */
-.quarto-dashboard .bslib-value-box.bg-primary {
-  background: linear-gradient(150deg, #1b5aa6 0%, #0e3f78 100%) !important;
+/* Une seule couleur d'accent, celle du site */
+.quarto-dashboard .card.valuebox.bslib-card.bslib-value-box[class*="bg-"],
+.quarto-dashboard .bslib-value-box[class*="bg-"] {
+  background: #1B4B3F !important;
+  color: #FBF8EF !important;
 }
-.quarto-dashboard .bslib-value-box.bg-success {
-  background: linear-gradient(150deg, #1f9d6b 0%, #117049 100%) !important;
-}
-.quarto-dashboard .bslib-value-box.bg-warning {
-  background: linear-gradient(150deg, #e89a3c 0%, #c66f16 100%) !important;
-  color: #ffffff !important;
-}
-.quarto-dashboard .bslib-value-box.bg-warning * { color: #ffffff !important; }
-.quarto-dashboard .bslib-value-box.bg-info {
-  background: linear-gradient(150deg, #7b5cd6 0%, #553aa6 100%) !important;
-}
-.quarto-dashboard .bslib-value-box.bg-secondary {
-  background: linear-gradient(150deg, #5b6b80 0%, #36424f 100%) !important;
-}
+.quarto-dashboard .bslib-value-box[class*="bg-"] * { color: #FBF8EF !important; }
 
 /* =================================================================
    4. En-tête du dashboard (bandeau titre)
@@ -227,8 +224,8 @@
   border-bottom: 2px solid var(--bf-line);
 }
 .quarto-dashboard .card .card-body code {
-  background: #f1f5fb;
-  color: #0b3a82;
+  background: #F3EEDF;
+  color: #1B4B3F;
   padding: 0.05rem 0.35rem;
   border-radius: 4px;
   font-size: 0.82em;

@@ -1,63 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://oboukary.github.io/post.html</loc>
-    <lastmod>2026-12-12T19:20:34.923Z</lastmod>
+    <loc>https://oboukary.github.io/projects/projects.html</loc>
+    <lastmod>2026-12-22T22:32:22.760Z</lastmod>
   </url>
   <url>
     <loc>https://oboukary.github.io/projects/04-burkina-macro-dashboard/index.html</loc>
-    <lastmod>2026-12-12T19:20:34.925Z</lastmod>
-  </url>
-  <url>
-    <loc>https://oboukary.github.io/projects/05-uemoa-streamlit-dashboard/index.html</loc>
-    <lastmod>2026-12-12T19:20:34.925Z</lastmod>
-  </url>
-  <url>
-    <loc>https://oboukary.github.io/resume.html</loc>
-    <lastmod>2026-12-12T19:20:34.926Z</lastmod>
-  </url>
-  <url>
-    <loc>https://oboukary.github.io/posts/bale_4/index.html</loc>
-    <lastmod>2026-12-12T19:20:34.924Z</lastmod>
-  </url>
-  <url>
-    <loc>https://oboukary.github.io/posts/index.html</loc>
-    <lastmod>2026-12-12T19:20:34.924Z</lastmod>
-  </url>
-  <url>
-    <loc>https://oboukary.github.io/posts/bale3_vasicek/index.html</loc>
-    <lastmod>2026-12-12T19:20:34.923Z</lastmod>
-  </url>
-  <url>
-    <loc>https://oboukary.github.io/about.html</loc>
-    <lastmod>2026-12-12T19:20:34.920Z</lastmod>
-  </url>
-  <url>
-    <loc>https://oboukary.github.io/contact.html</loc>
-    <lastmod>2026-12-12T19:20:34.923Z</lastmod>
-  </url>
-  <url>
-    <loc>https://oboukary.github.io/posts/xtable/index.html</loc>
-    <lastmod>2026-12-12T19:20:34.924Z</lastmod>
-  </url>
-  <url>
-    <loc>https://oboukary.github.io/posts/ccf/index.html</loc>
-    <lastmod>2026-12-12T19:20:34.924Z</lastmod>
-  </url>
-  <url>
-    <loc>https://oboukary.github.io/posts/ifrs9/index.html</loc>
-    <lastmod>2026-12-12T19:20:34.924Z</lastmod>
+    <lastmod>2026-12-22T22:32:22.759Z</lastmod>
   </url>
   <url>
     <loc>https://oboukary.github.io/index.html</loc>
-    <lastmod>2026-12-12T19:20:34.923Z</lastmod>
+    <lastmod>2026-12-22T22:32:22.757Z</lastmod>
   </url>
   <url>
-    <loc>https://oboukary.github.io/projects/projects.html</loc>
-    <lastmod>2026-12-12T19:20:34.925Z</lastmod>
+    <loc>https://oboukary.github.io/posts/index.html</loc>
+    <lastmod>2026-12-22T22:32:22.758Z</lastmod>
+  </url>
+  <url>
+    <loc>https://oboukary.github.io/posts/ifrs9/index.html</loc>
+    <lastmod>2026-12-22T22:32:22.758Z</lastmod>
+  </url>
+  <url>
+    <loc>https://oboukary.github.io/posts/bale3_vasicek/index.html</loc>
+    <lastmod>2026-12-22T22:32:22.758Z</lastmod>
   </url>
   <url>
     <loc>https://oboukary.github.io/services.html</loc>
-    <lastmod>2026-12-12T19:20:34.926Z</lastmod>
+    <lastmod>2026-12-22T22:32:22.760Z</lastmod>
+  </url>
+  <url>
+    <loc>https://oboukary.github.io/post.html</loc>
+    <lastmod>2026-12-22T22:32:22.757Z</lastmod>
+  </url>
+  <url>
+    <loc>https://oboukary.github.io/contact.html</loc>
+    <lastmod>2026-12-22T22:32:22.757Z</lastmod>
+  </url>
+  <url>
+    <loc>https://oboukary.github.io/about.html</loc>
+    <lastmod>2026-12-22T22:32:22.753Z</lastmod>
+  </url>
+  <url>
+    <loc>https://oboukary.github.io/resume.html</loc>
+    <lastmod>2026-12-22T22:32:22.760Z</lastmod>
+  </url>
+  <url>
+    <loc>https://oboukary.github.io/posts/ccf/index.html</loc>
+    <lastmod>2026-12-22T22:32:22.758Z</lastmod>
+  </url>
+  <url>
+    <loc>https://oboukary.github.io/posts/xtable/index.html</loc>
+    <lastmod>2026-12-22T22:32:22.758Z</lastmod>
+  </url>
+  <url>
+    <loc>https://oboukary.github.io/posts/bale_4/index.html</loc>
+    <lastmod>2026-12-22T22:32:22.758Z</lastmod>
+  </url>
+  <url>
+    <loc>https://oboukary.github.io/projects/05-uemoa-streamlit-dashboard/index.html</loc>
+    <lastmod>2026-12-22T22:32:22.760Z</lastmod>
   </url>
 </urlset>

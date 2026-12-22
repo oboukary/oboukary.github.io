@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Blog – Boukary Ouedraogo&lt;span class='navbar-subtitle'&gt;Consultant Data &amp; Analytics – Finance, Économie, Risque &amp; Décision&lt;/span&gt;</title>
+<title>Blog – Boukary Ouedraogo</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -30,6 +30,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
@@ -45,10 +46,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-044bf7ef0537f086ca75617b6fd1a570.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-8c20343650b2d0ea8f52c15ad869d44b.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-753503508828a0c5cf7d88a76e4a23cc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-66fd2ab7f84ee8f159fa58c6212d3d29.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -86,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-date','listing-title','listing-subtitle',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-title','listing-description','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
       searchColumns: ["listing-date","listing-title","listing-author","listing-subtitle","listing-image","listing-description"],
     };
@@ -103,7 +104,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/sas.min.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Arapey:ital@0;1&amp;family=Karla:wght@300;400;500;600;700&amp;family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -138,7 +139,7 @@ window.Quarto = {
 <link rel="stylesheet" href="../assets/css/syntax-languages.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Aller au contenu principal</a>
+<body class="nav-fixed rv-page quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Aller au contenu principal</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -146,7 +147,7 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">Boukary Ouedraogo<span class="navbar-subtitle">Consultant Data &amp; Analytics – Finance, Économie, Risque &amp; Décision</span></span>
+    <span class="navbar-title">Boukary Ouedraogo<span class="navbar-subtitle">Consultant Data &amp; Analytics. Finance, économie, risque et décision.</span></span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Basculer la navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -156,7 +157,7 @@ window.Quarto = {
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="../about.html"> 
-<span class="menu-text">A propos</span></a>
+<span class="menu-text">À propos</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../services.html"> 
@@ -186,9 +187,7 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
-    </div>
+    
 <!-- main -->
 <main class="content column-page" id="quarto-document-content" tabindex="-1">
 
@@ -235,7 +234,7 @@ window.Quarto = {
     </div>
 </div>
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="UiUyQ0xhVGVYJTJDUmVwb3J0aW5nJTJDQXN0dWNlcyUyQ1IlQzMlQTlncmVzc2lvbg==" data-listing-date-sort="1780963200000" data-listing-file-modified-sort="1797103234924" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2039">
+<div class="quarto-post image-right" data-index="0" data-categories="UiUyQ0xhVGVYJTJDUmVwb3J0aW5nJTJDQXN0dWNlcyUyQ1IlQzMlQTlncmVzc2lvbg==" data-listing-date-sort="1780963200000" data-listing-file-modified-sort="1797978742758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2039">
 <div class="thumbnail"><a href="../posts/xtable/index.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
@@ -245,8 +244,10 @@ window.Quarto = {
 <h3 class="no-anchor listing-title">
 <a href="../posts/xtable/index.html" class="no-external-icon">xtable : de la régression R au tableau LaTeX en une ligne</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../posts/xtable/index.html" class="no-external-icon">Sept astuces pour convertir la sortie d’un modèle en tableau soigné, sans recopie manuelle ni erreur de transcription</a>
+<div class="listing-description">
+<a href="../posts/xtable/index.html" class="no-external-icon">
+<p>Le package xtable transforme la sortie d’un modèle R en tableau LaTeX en une seule ligne de code. Sept astuces pratiques - booktabs, décimales, légende, intégration Quarto - pour un reporting reproductible et sans erreur de recopie.</p>
+</a>
 </div>
 </div>
 <div class="metadata">
@@ -257,7 +258,7 @@ window.Quarto = {
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="UmlzcXVlJTIwZGUlMjBDciVDMyVBOWRpdCUyQ0IlQzMlQTJsZSUyMElJSSUyQ0VBRCUyQ0ZpbmFuY2UlMjBRdWFudGl0YXRpdmUlMkNSJUMzJUE5Z2xlbWVudGF0aW9u" data-listing-date-sort="1780704000000" data-listing-file-modified-sort="1797103234924" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="18" data-listing-word-count-sort="3566">
+<div class="quarto-post image-right" data-index="1" data-categories="UmlzcXVlJTIwZGUlMjBDciVDMyVBOWRpdCUyQ0IlQzMlQTJsZSUyMElJSSUyQ0VBRCUyQ0ZpbmFuY2UlMjBRdWFudGl0YXRpdmUlMkNSJUMzJUE5Z2xlbWVudGF0aW9u" data-listing-date-sort="1780704000000" data-listing-file-modified-sort="1797978742758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="18" data-listing-word-count-sort="3566">
 <div class="thumbnail"><a href="../posts/ccf/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="ccf/index_files/figure-html/capital-vs-ccf-1.png" alt="Capital requis en fonction du CCF pour deux niveaux de PD"  class="thumbnail-image card-img"/></p>
@@ -267,8 +268,10 @@ window.Quarto = {
 <h3 class="no-anchor listing-title">
 <a href="../posts/ccf/index.html" class="no-external-icon">Le Credit Conversion Factor (CCF) : du hors-bilan à l’exposition au défaut</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../posts/ccf/index.html" class="no-external-icon">Comment une promesse de financement devient une dette réelle : grille standard de Bâle III finalisé, approches IRB et estimation, illustrées par des exemples chiffrés</a>
+<div class="listing-description">
+<a href="../posts/ccf/index.html" class="no-external-icon">
+<p>Le facteur de conversion de crédit (CCF) traduit les engagements hors-bilan non tirés en exposition au défaut (EAD). Intuition, grille de l’approche standard, traitement F-IRB et A-IRB, estimation empirique et exemples concrets chiffrés.</p>
+</a>
 </div>
 </div>
 <div class="metadata">
@@ -279,7 +282,7 @@ window.Quarto = {
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="UmlzcXVlJTIwZGUlMjBDciVDMyVBOWRpdCUyQ0IlQzMlQTJsZSUyMElJSSUyQ0ZpbmFuY2UlMjBRdWFudGl0YXRpdmUlMkNNb2QlQzMlQTlsaXNhdGlvbg==" data-listing-date-sort="1780185600000" data-listing-file-modified-sort="1797103234923" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="20" data-listing-word-count-sort="3984">
+<div class="quarto-post image-right" data-index="2" data-categories="UmlzcXVlJTIwZGUlMjBDciVDMyVBOWRpdCUyQ0IlQzMlQTJsZSUyMElJSSUyQ0ZpbmFuY2UlMjBRdWFudGl0YXRpdmUlMkNNb2QlQzMlQTlsaXNhdGlvbg==" data-listing-date-sort="1780185600000" data-listing-file-modified-sort="1797978742758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="20" data-listing-word-count-sort="3984">
 <div class="thumbnail"><a href="../posts/bale3_vasicek/index.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="bale3_vasicek/index_files/figure-html/var-el-ul-1.png" alt="Distribution des pertes asymetrique montrant EL, UL, VaR et la queue 100 pourcent moins le niveau de confiance"  class="thumbnail-image card-img"/></p>
@@ -289,8 +292,10 @@ window.Quarto = {
 <h3 class="no-anchor listing-title">
 <a href="../posts/bale3_vasicek/index.html" class="no-external-icon">Du Modèle de Vasicek à la formule de capital Bâle III</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../posts/bale3_vasicek/index.html" class="no-external-icon">Analyse analytique de l’approche IRB : fondements probabilistes et ajustement de maturité</a>
+<div class="listing-description">
+<a href="../posts/bale3_vasicek/index.html" class="no-external-icon">
+<p>Déconstruction mathématique de la formule de capital réglementaire Bâle III : du modèle structurel de Merton au modèle ASRF de Vasicek, jusqu’à l’ajustement de maturité.</p>
+</a>
 </div>
 </div>
 <div class="metadata">
@@ -301,7 +306,7 @@ window.Quarto = {
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="UiVDMyVBOWdsZW1lbnRhdGlvbiUyQ1Jpc3F1ZSUyMGRlJTIwY3IlQzMlQTlkaXQlMkNJRlJTJTIwOSUyQ0ZpbmFuY2UlMkNDb21wdGFiaWxpdCVDMyVBOQ==" data-listing-date-sort="1778630400000" data-listing-file-modified-sort="1797103234924" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1865">
+<div class="quarto-post image-right" data-index="3" data-categories="UiVDMyVBOWdsZW1lbnRhdGlvbiUyQ1Jpc3F1ZSUyMGRlJTIwY3IlQzMlQTlkaXQlMkNJRlJTJTIwOSUyQ0ZpbmFuY2UlMkNDb21wdGFiaWxpdCVDMyVBOQ==" data-listing-date-sort="1778630400000" data-listing-file-modified-sort="1797978742758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1865">
 <div class="thumbnail"><a href="../posts/ifrs9/index.html" class="no-external-icon">
 
 <img loading="lazy" src="../posts/ifrs9/ifrs9-cover.svg" class="thumbnail-image">
@@ -311,6 +316,11 @@ window.Quarto = {
 <h3 class="no-anchor listing-title">
 <a href="../posts/ifrs9/index.html" class="no-external-icon">IFRS 9 : Le modèle de dépréciation en 3 stades décrypté</a>
 </h3>
+<div class="listing-description">
+<a href="../posts/ifrs9/index.html" class="no-external-icon">
+<p>Maîtrisez les 15 concepts fondamentaux d’IFRS 9 : modèle ECL en 3 stades, paramètres de risque et gouvernance du provisionnement. Le vocabulaire qu’attendent banquiers, auditeurs et analystes.</p>
+</a>
+</div>
 </div>
 <div class="metadata">
 <a href="../posts/ifrs9/index.html" class="no-external-icon">
@@ -320,7 +330,7 @@ window.Quarto = {
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="4" data-categories="UiVDMyVBOWdsZW1lbnRhdGlvbiUyQ1Jpc3F1ZSUyMGRlJTIwY3IlQzMlQTlkaXQlMkNCJUMzJUEybGUlMjBJViUyQ0ZpbmFuY2U=" data-listing-date-sort="1766620800000" data-listing-file-modified-sort="1797103234924" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1450">
+<div class="quarto-post image-right" data-index="4" data-categories="UiVDMyVBOWdsZW1lbnRhdGlvbiUyQ1Jpc3F1ZSUyMGRlJTIwY3IlQzMlQTlkaXQlMkNCJUMzJUEybGUlMjBJViUyQ0ZpbmFuY2U=" data-listing-date-sort="1766620800000" data-listing-file-modified-sort="1797978742758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1450">
 <div class="thumbnail"><a href="../posts/bale_4/index.html" class="no-external-icon">
 
 <img loading="lazy" src="../posts/bale_4/bale-iv-cover.png" class="thumbnail-image">
@@ -330,11 +340,16 @@ window.Quarto = {
 <h3 class="no-anchor listing-title">
 <a href="../posts/bale_4/index.html" class="no-external-icon">Bâle IV : Évolutions du cadre prudentiel du risque de crédit</a>
 </h3>
+<div class="listing-description">
+<a href="../posts/bale_4/index.html" class="no-external-icon">
+<p>Analyse des principales évolutions de Bâle IV par rapport à Bâle III dans le traitement du risque de crédit : output floor, approche standard et approches IRB</p>
+</a>
+</div>
 </div>
 <div class="metadata">
 <a href="../posts/bale_4/index.html" class="no-external-icon">
 <div class="listing-date">
-25 déc. 2025
+25 décembre 2025
 </div>
 </a>
 </div>
@@ -351,11 +366,11 @@ window.Quarto = {
 (function () {
   function cleanTitle() {
     var path = window.location.pathname.replace(/\/+$/, "");
-    var isHome = path === "" || /\/(index(\.html)?)?$/.test(path);
+    var isHome = path === "" || path === "/index.html";
 
     if (isHome) {
       // Page d'accueil : nom seulement
-      document.title = "Home";
+      document.title = "Boukary Ouedraogo";
       return;
     }
 
@@ -364,7 +379,7 @@ window.Quarto = {
     t = t.replace(/<[^>]*>/g, "");
     t = t.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
     t = t.replace(/\s[-–—]\s.*$/, "").trim();
-    document.title = t || "Home";
+    document.title = t || "Boukary Ouedraogo";
   }
   cleanTitle();
   document.addEventListener("DOMContentLoaded", cleanTitle);
@@ -445,7 +460,7 @@ window.Quarto = {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("^(?:http:|https:)\/\.oboukary.github\.io\/**");
+        var filterRegex = new RegExp("^(?:http:|https:)\/\/oboukary\.github\.io\/");
       const newWindowLabel = "(opens in a new tab)";
       const newWindowNoteId = "quarto-ext-newwindow-label";
       // Links reference one hidden label through aria-describedby, so the
@@ -877,13 +892,14 @@ window.Quarto = {
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p>
-Copyright ©
+©
 <script>document.write(new Date().getFullYear())</script>
+Boukary Ouedraogo. Site créé avec Quarto et R.
 </p>
 </div>   
     <div class="nav-footer-center">
-<p>Site crée par Boukary Ouedraogo avec ❤️, <a href="https://quarto.org/">Quarto</a> et <img width="20" height="20" src="https://img.icons8.com/fluency/48/r-project.png" alt="r-project"></p>
-</div>
+      &nbsp;
+    </div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">

@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Boukary Ouedraogo&lt;span class="navbar-subtitle"&gt;Consultant Data &amp; Analytics – Finance, Économie, Risque &amp; Décision&lt;/span&gt;</title>
+<title>Accueil – Boukary Ouedraogo</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -30,6 +30,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
@@ -43,11 +44,12 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-044bf7ef0537f086ca75617b6fd1a570.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-8c20343650b2d0ea8f52c15ad869d44b.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2a48ec4262b3b3092728df1f4f00c8f8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-98884a56c1f23b5f82f6d49478fe770f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,21 +80,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-posts .list');
+    const listingTargetEl = window.document.querySelector('#listing-publications .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-image','listing-date','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      page: 3,
-    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+      valueNames: ['listing-project','listing-lang','listing-language','listing-website','listing-format','listing-execute','listing-resources','listing-engines','listing-title','listing-author','listing-date','listing-categories','listing-description','listing-image','listing-draft','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-subtitle','listing-bibliography','listing-link-citations',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-lang","listing-language","listing-website","listing-format","listing-execute","listing-resources","listing-engines","listing-title","listing-author","listing-date","listing-categories","listing-description","listing-image","listing-draft","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-subtitle","listing-bibliography","listing-link-citations"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-posts'] = new List('listing-posts', options);
+    window['quarto-listings']['listing-publications'] = new List('listing-publications', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -103,7 +104,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/sas.min.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Arapey:ital@0;1&amp;family=Karla:wght@300;400;500;600;700&amp;family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -138,7 +139,7 @@ window.Quarto = {
 <link rel="stylesheet" href="assets/css/syntax-languages.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Aller au contenu principal</a>
+<body class="nav-fixed rv-page rv-accueil rv-sans-titre rv-bandeau quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Aller au contenu principal</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -146,7 +147,7 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Boukary Ouedraogo<span class="navbar-subtitle">Consultant Data &amp; Analytics – Finance, Économie, Risque &amp; Décision</span></span>
+    <span class="navbar-title">Boukary Ouedraogo<span class="navbar-subtitle">Consultant Data &amp; Analytics. Finance, économie, risque et décision.</span></span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Basculer la navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -156,7 +157,7 @@ window.Quarto = {
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="./about.html"> 
-<span class="menu-text">A propos</span></a>
+<span class="menu-text">À propos</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./services.html"> 
@@ -188,143 +189,116 @@ window.Quarto = {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<div class="quarto-about-marquee column-page">
-  <div class="about-image-container">
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Accueil</h1>
+</div>
+
+
+
+<div class="quarto-title-meta column-page">
+
+    
+  
+    
   </div>
-  <div class="about-contents">
-    <header id="title-block-header" class="quarto-title-block"></header> <main class="content column-page" id="quarto-document-content" tabindex="-1">
-<div id="hero-heading">
-<p align="center">
-<img src="assets/svg/welcome.svg" width="750">
-</p>
-</div>
-<hr>
-<section id="publications-récentes" class="level2">
-<h2 data-anchor-id="publications-récentes">Publications récentes</h2>
-<div id="listing-posts" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="UiUyQ0xhVGVYJTJDUmVwb3J0aW5nJTJDQXN0dWNlcyUyQ1IlQzMlQTlncmVzc2lvbg==" data-listing-date-sort="1780963200000" data-listing-file-modified-sort="1797103234924" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2039">
-<a href="./posts/xtable/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-xtable : de la régression R au tableau LaTeX en une ligne
-</h5>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-9 juin 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-categories="UmlzcXVlJTIwZGUlMjBDciVDMyVBOWRpdCUyQ0IlQzMlQTJsZSUyMElJSSUyQ0VBRCUyQ0ZpbmFuY2UlMjBRdWFudGl0YXRpdmUlMkNSJUMzJUE5Z2xlbWVudGF0aW9u" data-listing-date-sort="1780704000000" data-listing-file-modified-sort="1797103234924" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="18" data-listing-word-count-sort="3566">
-<a href="./posts/ccf/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top"><img loading='lazy' src="posts/ccf/index_files/figure-html/capital-vs-ccf-1.png" alt="Capital requis en fonction du CCF pour deux niveaux de PD" style="height: 150px;"  class="thumbnail-image card-img"/></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Le Credit Conversion Factor (CCF) : du hors-bilan à l’exposition au défaut
-</h5>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-6 juin 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="UmlzcXVlJTIwZGUlMjBDciVDMyVBOWRpdCUyQ0IlQzMlQTJsZSUyMElJSSUyQ0ZpbmFuY2UlMjBRdWFudGl0YXRpdmUlMkNNb2QlQzMlQTlsaXNhdGlvbg==" data-listing-date-sort="1780185600000" data-listing-file-modified-sort="1797103234923" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="20" data-listing-word-count-sort="3984">
-<a href="./posts/bale3_vasicek/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top"><img loading='lazy' src="posts/bale3_vasicek/index_files/figure-html/var-el-ul-1.png" alt="Distribution des pertes asymetrique montrant EL, UL, VaR et la queue 100 pourcent moins le niveau de confiance" style="height: 150px;"  class="thumbnail-image card-img"/></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Du Modèle de Vasicek à la formule de capital Bâle III
-</h5>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-31 mai 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="3" data-categories="UiVDMyVBOWdsZW1lbnRhdGlvbiUyQ1Jpc3F1ZSUyMGRlJTIwY3IlQzMlQTlkaXQlMkNJRlJTJTIwOSUyQ0ZpbmFuY2UlMkNDb21wdGFiaWxpdCVDMyVBOQ==" data-listing-date-sort="1778630400000" data-listing-file-modified-sort="1797103234924" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1865">
-<a href="./posts/ifrs9/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" data-src="./posts/ifrs9/ifrs9-cover.svg" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-IFRS 9 : Le modèle de dépréciation en 3 stades décrypté
-</h5>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-13 mai 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="4" data-categories="UiVDMyVBOWdsZW1lbnRhdGlvbiUyQ1Jpc3F1ZSUyMGRlJTIwY3IlQzMlQTlkaXQlMkNCJUMzJUEybGUlMjBJViUyQ0ZpbmFuY2U=" data-listing-date-sort="1766620800000" data-listing-file-modified-sort="1797103234924" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1450">
-<a href="./posts/bale_4/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" data-src="./posts/bale_4/bale-iv-cover.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Bâle IV : Évolutions du cadre prudentiel du risque de crédit
-</h5>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-25 déc. 2025
-</div>
-</div>
-</div>
-</div></a>
-</div>
-</div>
+  
+
+
+</header>
+
+
+<section class="rv-colonnes" style="padding: 44px 0 64px">
+<article class="rv-colonnes__principal">
+<h1 class="rv-titre"><a href="posts/bale3_vasicek/index.html">Modèle de Vasicek et formule de capital Bâle III</a></h1>
+<p class="rv-meta" style="margin-top: 16px">Boukary Ouedraogo, 31 mai 2026</p>
+<figure class="rv-figure figure">
+<figcaption><strong>Le capital croît moins vite que le risque</strong>Exigence de capital K en % de l'exposition, selon la probabilité de défaut (PD)</figcaption>
+<svg viewbox="0 0 700 340" role="img" aria-label="Courbes de l'exigence de capital selon la PD. À 20 % de PD, K atteint 19,1 % pour une LGD de 45 % et 10,6 % pour une LGD de 25 %.">
+<g stroke="#D8D1BE" stroke-width="1"><path d="M50 240H630"></path><path d="M50 180H630"></path><path d="M50 120H630"></path><path d="M50 60H630"></path></g>
+<path d="M50 300H630" stroke="#1D1B16" stroke-width="1"></path>
+<g font-size="14" fill="#565145"><text x="40" y="305" text-anchor="end">0</text><text x="40" y="245" text-anchor="end">5</text><text x="40" y="185" text-anchor="end">10</text><text x="40" y="125" text-anchor="end">15</text><text x="40" y="65" text-anchor="end">20</text><text x="50" y="324" text-anchor="middle">0 %</text><text x="195" y="324" text-anchor="middle">5 %</text><text x="340" y="324" text-anchor="middle">10 %</text><text x="485" y="324" text-anchor="middle">15 %</text><text x="630" y="324" text-anchor="middle">20 %</text></g>
+<path d="M51 290 L53 284 L56 277 L60 269 L64 263 L72 256 L79 251 L94 244 L108 239 L137 231 L166 226 L195 220 L224 215 L282 205 L340 197 L398 190 L456 184 L514 180 L572 176 L630 173" fill="none" stroke="#8A8371" stroke-width="2.5" stroke-linejoin="round"></path>
+<path d="M51 281 L53 272 L56 258 L60 244 L64 233 L72 221 L79 211 L94 199 L108 190 L137 177 L166 166 L195 156 L224 147 L282 130 L340 115 L398 102 L456 92 L514 83 L572 77 L630 71" fill="none" stroke="#1B4B3F" stroke-width="3.5" stroke-linejoin="round"></path>
+<text x="398" y="86" text-anchor="end" font-size="15" font-weight="600" fill="#1B4B3F">LGD 45 %</text>
+<text x="456" y="212" font-size="15" font-weight="600" fill="#565145">LGD 25 %</text>
+</svg>
+<p class="rv-figure__source">Formule IRB, portefeuille entreprises, maturité 2,5 ans, quantile 99,9 %.</p>
+</figure>
+</article>
+
+<div class="rv-colonnes__marge">
+<h2 class="rv-rubrique anchored">Publications récentes</h2>
+
+<div id="listing-publications" class="quarto-listing quarto-listing-container-custom">
+
+<article class="rv-recent" data-index="0" data-categories="UiUyQ0xhVGVYJTJDUmVwb3J0aW5nJTJDQXN0dWNlcyUyQ1IlQzMlQTlncmVzc2lvbg==" data-listing-date-sort="1780963200000" data-listing-file-modified-sort="1797978742758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2039">
+<h3 class="no-anchor"><a href="./posts/xtable/index.html">xtable : de la régression R au tableau LaTeX en une ligne</a></h3>
+<p>9 juin 2026</p>
+</article>
+
+<article class="rv-recent" data-index="1" data-categories="UmlzcXVlJTIwZGUlMjBDciVDMyVBOWRpdCUyQ0IlQzMlQTJsZSUyMElJSSUyQ0VBRCUyQ0ZpbmFuY2UlMjBRdWFudGl0YXRpdmUlMkNSJUMzJUE5Z2xlbWVudGF0aW9u" data-listing-date-sort="1780704000000" data-listing-file-modified-sort="1797978742758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="18" data-listing-word-count-sort="3566">
+<h3 class="no-anchor"><a href="./posts/ccf/index.html">Le Credit Conversion Factor (CCF) : du hors-bilan à l'exposition au défaut</a></h3>
+<p>6 juin 2026</p>
+</article>
+
+<article class="rv-recent" data-index="2" data-categories="UiVDMyVBOWdsZW1lbnRhdGlvbiUyQ1Jpc3F1ZSUyMGRlJTIwY3IlQzMlQTlkaXQlMkNJRlJTJTIwOSUyQ0ZpbmFuY2UlMkNDb21wdGFiaWxpdCVDMyVBOQ==" data-listing-date-sort="1778630400000" data-listing-file-modified-sort="1797978742758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1865">
+<h3 class="no-anchor"><a href="./posts/ifrs9/index.html">IFRS 9 : Le modèle de dépréciation en 3 stades décrypté</a></h3>
+<p>13 mai 2026</p>
+</article>
+
+<article class="rv-recent" data-index="3" data-categories="UiVDMyVBOWdsZW1lbnRhdGlvbiUyQ1Jpc3F1ZSUyMGRlJTIwY3IlQzMlQTlkaXQlMkNCJUMzJUEybGUlMjBJViUyQ0ZpbmFuY2U=" data-listing-date-sort="1766620800000" data-listing-file-modified-sort="1797978742758" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1450">
+<h3 class="no-anchor"><a href="./posts/bale_4/index.html">Bâle IV : Évolutions du cadre prudentiel du risque de crédit</a></h3>
+<p>25 décembre 2025</p>
+</article>
+
 <div class="listing-no-matching d-none">Aucun article correspondant</div>
-<nav id="posts-pagination" class="listing-pagination" aria-label="Page Navigation">
-  <ul class="pagination"></ul>
-</nav>
 </div>
-<hr>
-
-
+<a class="rv-suite" href="posts/index.html">Tous les articles</a>
+</div>
 </section>
-</main> 
-    <div class="about-footer"><div class="about-links">
-  <a href="mailto:bo.ouedraogo7@gmail.com" class="about-link" rel="" target="">
-    <i class="bi bi-envelope"></i>
-     <span class="about-link-text">Email</span>
-  </a>
-  <a href="https://github.com/oboukary" class="about-link" rel="" target="">
-    <i class="bi bi-github"></i>
-     <span class="about-link-text">GitHub</span>
-  </a>
-  <a href="https://www.linkedin.com/in/oboukary/" class="about-link" rel="" target="">
-    <i class="bi bi-linkedin"></i>
-     <span class="about-link-text">LinkedIn</span>
-  </a>
+
+<section class="rv-section rv-section--forte">
+<h2 class="anchored">Domaines d'intervention</h2>
+<div class="rv-grille">
+<div><h3 class="anchored">Business Intelligence &amp; Analytics</h3><p>Tableaux de bord, suivi de KPIs et reporting automatisé pour la direction.</p></div>
+<div><h3 class="anchored">Data Science &amp; Machine Learning</h3><p>Scoring, détection de fraude, segmentation et prévision de séries temporelles.</p></div>
+<div><h3 class="anchored">Finance quantitative &amp; Pricing</h3><p>Rentabilité, tarification, contrôle de gestion et modèles de risque de crédit (Bâle, IFRS 9).</p></div>
+<div><h3 class="anchored">Études économiques &amp; Évaluation d'impact</h3><p>Économétrie, enquêtes statistiques et évaluation de politiques publiques.</p></div>
 </div>
+</section>
+
+<section class="rv-section">
+<h2 class="anchored">Projets</h2>
+<div class="rv-grille rv-grille--large">
+<article><h3 class="rv-serif anchored"><a href="projects/05-uemoa-streamlit-dashboard/index.html">UEMOA Macro Dashboard</a></h3><p>Application Streamlit qui suit les indicateurs macroéconomiques des huit pays de l'UEMOA à partir de l'API de la Banque mondiale.</p></article>
+<article><h3 class="rv-serif anchored"><a href="projects/04-burkina-macro-dashboard/index.html">Burkina Faso : indicateurs macroéconomiques</a></h3><p>Tableau de bord Quarto en R : PIB, inflation, chômage et ouverture commerciale, avec les données de la Banque mondiale et de FRED.</p></article>
 </div>
-  </div>
+</section>
+
+<section class="rv-contact">
+<div class="rv-contact__contenu">
+<div class="rv-contact__texte"><h2 class="anchored">Parlons de votre projet</h2><p>Tableau de bord sur mesure, modèle prédictif ou migration SAS vers Dataiku et Python : le premier échange est offert.</p></div>
+<a class="rv-bouton" href="contact.html">Me contacter</a>
 </div>
- <!-- /main -->
+</section>
+
+
+
+
+
+</main> <!-- /main -->
 <script>
 (function () {
   function cleanTitle() {
     var path = window.location.pathname.replace(/\/+$/, "");
-    var isHome = path === "" || /\/(index(\.html)?)?$/.test(path);
+    var isHome = path === "" || path === "/index.html";
 
     if (isHome) {
       // Page d'accueil : nom seulement
-      document.title = "Home";
+      document.title = "Boukary Ouedraogo";
       return;
     }
 
@@ -333,7 +307,7 @@ Bâle IV : Évolutions du cadre prudentiel du risque de crédit
     t = t.replace(/<[^>]*>/g, "");
     t = t.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
     t = t.replace(/\s[-–—]\s.*$/, "").trim();
-    document.title = t || "Home";
+    document.title = t || "Boukary Ouedraogo";
   }
   cleanTitle();
   document.addEventListener("DOMContentLoaded", cleanTitle);
@@ -343,6 +317,13 @@ Bâle IV : Évolutions du cadre prudentiel du risque de crédit
 
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -407,7 +388,7 @@ Bâle IV : Évolutions du cadre prudentiel du risque de crédit
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("^(?:http:|https:)\/\.oboukary.github\.io\/**");
+        var filterRegex = new RegExp("^(?:http:|https:)\/\/oboukary\.github\.io\/");
       const newWindowLabel = "(opens in a new tab)";
       const newWindowNoteId = "quarto-ext-newwindow-label";
       // Links reference one hidden label through aria-describedby, so the
@@ -839,13 +820,14 @@ Bâle IV : Évolutions du cadre prudentiel du risque de crédit
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p>
-Copyright ©
+©
 <script>document.write(new Date().getFullYear())</script>
+Boukary Ouedraogo. Site créé avec Quarto et R.
 </p>
 </div>   
     <div class="nav-footer-center">
-<p>Site crée par Boukary Ouedraogo avec ❤️, <a href="https://quarto.org/">Quarto</a> et <img width="20" height="20" src="https://img.icons8.com/fluency/48/r-project.png" alt="r-project"></p>
-</div>
+      &nbsp;
+    </div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">

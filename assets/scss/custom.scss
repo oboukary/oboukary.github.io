@@ -1,58 +1,57 @@
 /*-- scss:defaults --*/
 
 /* ============================================================
-   Design System — Tokens
+   Thème « revue économique » - tokens du site
+   Papier crème, encre brun-noir, un seul accent vert.
+   Titres : Newsreader. Texte et interface : IBM Plex Sans.
    ============================================================ */
 
-/* Couleurs */
-$bs-blue:        #023475;
-$brand-primary:  #023475;
-$brand-primary-dark: #01234d;
-$brand-primary-light: #1d4ed8;
-$brand-accent:   #0ea5e9;
-$brand-ink:      #0f172a;
-$brand-text:     #1f2937;
-$brand-muted:    #64748b;
-$brand-border:   #e5e7eb;
-$brand-bg:       #ffffff;
-$brand-bg-soft:  #f8fafc;
+$rv-paper:  #FBF8EF;
+$rv-ink:    #1D1B16;
+$rv-text:   #403C32;
+$rv-muted:  #565145;
+$rv-rule:   #D8D1BE;
+$rv-tint:   #F3EEDF;
+$rv-green:  #1B4B3F;
+$rv-on-green: #DDE6DC;
+$rv-width:  1160px;
+$rv-gutter: 24px;
 
-$bs-pagination-active-bg: $brand-primary !default;
-$bs-primary: $brand-primary !default;
-$bs-btn-hover-bg: $brand-primary-dark !default;
+$body-bg:       $rv-paper;
+$body-color:    $rv-ink;
+$primary:       $rv-green;
+$link-color:    $rv-green;
+$border-color:  $rv-rule;
+$border-radius: 0;
+$border-radius-sm: 0;
+$border-radius-lg: 0;
+$enable-shadows: false;
 
-/* Typographie - source unique de verite pour tout le site.
-   - Corps de texte : Karla (sans-serif humaniste, chaleureux et tres lisible)
-   - Titres / affichage : Arapey (serif elegant a graisse unique, optical sizing)
-   - Code : Roboto Mono
-   Les partiels de pages (_services, etc.) reutilisent ces variables pour que
-   l'ensemble du site partage la meme police, fine, professionnelle et elegante.
-   NB : Arapey n'existe qu'en graisse 400 (+ italique) ; les titres sont donc
-   reglés en 400 et la synthese de graisse est desactivee (voir regle h1-h6). */
-$font-family-sans-serif: 'Karla', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
-                         Oxygen, Ubuntu, 'Helvetica Neue', sans-serif !default;
-$font-family-serif: 'Arapey', Georgia, Cambria, 'Times New Roman', serif !default;
-$font-family-monospace: 'Roboto Mono', 'SF Mono', Monaco, 'Cascadia Code',
-                        Consolas, 'Courier New', monospace !default;
+$navbar-bg: $rv-paper;
+$navbar-fg: $rv-ink;
+$navbar-hl: $rv-green;
+$footer-bg: $rv-paper;
+$footer-fg: $rv-muted;
 
-$headings-font-family: $font-family-serif !default;
-
-$line-height-base: 1.7 !default;
-$headings-font-weight: 400 !default;
-$headings-line-height: 1.25 !default;
-$headings-letter-spacing: -0.01em;
+$font-family-sans-serif: 'IBM Plex Sans', Arial, sans-serif;
+$font-family-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+$font-family-monospace: 'IBM Plex Mono', Consolas, 'Courier New', monospace;
+$font-size-root: 16px;
+$line-height-base: 1.6;
+$headings-font-family: $font-family-serif;
+$headings-font-weight: 500;
+$headings-line-height: 1.18;
+$headings-color: $rv-ink;
 
 /*-- scss:rules --*/
 
 /* ============================================================
-   Reset & Base
+   Base
    ============================================================ */
 
-html {
-  scroll-behavior: smooth;
-  text-rendering: optimizeLegibility;
+body {
+  font-optical-sizing: auto;
   -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -63,601 +62,761 @@ html {
   }
 }
 
-body {
-  font-family: $font-family-sans-serif;
-  line-height: $line-height-base;
-  color: $brand-text;
-  background-color: $brand-bg;
-  font-feature-settings: 'kern', 'liga', 'calt';
+h1, h2, h3, h4 {
+  letter-spacing: -0.01em;
+  text-wrap: balance;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: $font-family-serif;
-  font-weight: $headings-font-weight;
-  line-height: $headings-line-height;
-  letter-spacing: $headings-letter-spacing;
-  color: $brand-ink;
-  font-optical-sizing: auto;
-  /* Arapey n'a qu'une graisse : on empeche le faux-gras synthetique
-     pour un rendu propre, meme la ou un partiel force 600/700. */
-  font-synthesis: none;
-}
+b, strong { font-weight: 600; }
 
-h1 { font-weight: 400; }
-
-p {
-  margin-bottom: 1.2rem;
-}
-
-ul, ol {
-  margin-bottom: 1.2rem;
-}
-
-li {
-  margin-bottom: 0.4rem;
-}
-
-/* Sélection de texte */
-::selection {
-  background: rgba($brand-primary, 0.15);
-  color: $brand-ink;
-}
-
-/* Focus visible accessible */
-:focus-visible {
-  outline: 2px solid $brand-accent;
-  outline-offset: 3px;
-  border-radius: 3px;
-}
-
-/* ============================================================
-   Layout — neutralise les anciens hacks de positionnement
-   ============================================================ */
-
-#quarto-document-content {
-  max-width: 1480px;
-  margin: 0 auto;
-  width: 100%;
-  position: static;
-  left: auto;
-}
-
-main.content,
-#quarto-content > main {
-  padding-inline: clamp(1rem, 3vw, 2.5rem);
-  max-width: 1480px;
-  margin-inline: auto;
-}
-
-/* ============================================================
-   Navbar
-   ============================================================ */
-
-.navbar {
-  background: linear-gradient(180deg, $brand-primary 0%, darken($brand-primary, 4%) 100%);
-  position: sticky;
-  top: 0;
-  z-index: 1030;
-  padding-block: 1rem;
-  padding-inline: clamp(1rem, 3vw, 2rem);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.04), 0 8px 24px -16px rgba(0, 0, 0, 0.3);
-  transition: padding 200ms ease, box-shadow 200ms ease;
-
-  /* Subtil ligne accent en bas */
-  &::after {
-    content: '';
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    height: 1px;
-    background: linear-gradient(90deg,
-      transparent 0%,
-      rgba($brand-accent, 0.5) 50%,
-      transparent 100%);
-    pointer-events: none;
-  }
-
-  .navbar-brand,
-  .navbar-title {
-    color: #fff;
-    font-weight: 600;
-    font-size: 1.0625rem;
-    letter-spacing: -0.01em;
-    line-height: 1.25;
-    transition: opacity 200ms ease, transform 200ms ease;
-
-    &:hover {
-      opacity: 0.92;
-      transform: translateY(-1px);
-    }
-  }
-
-  .navbar-nav {
-    gap: 0.125rem;
-    align-items: center;
-  }
-
-  .nav-item {
-    position: relative;
-  }
-
-  .nav-link {
-    color: rgba(255, 255, 255, 0.78) !important;
-    font-weight: 500;
-    font-size: 0.9375rem;
-    letter-spacing: 0.005em;
-    padding: 0.5rem 0.95rem !important;
-    border-radius: 6px;
-    position: relative;
-    transition: color 220ms ease;
-
-    /* Underline animé au hover */
-    &::after {
-      content: '';
-      position: absolute;
-      left: 50%;
-      bottom: 4px;
-      width: 0;
-      height: 1.5px;
-      background: $brand-accent;
-      transition: width 240ms ease, left 240ms ease;
-      transform: translateX(0);
-    }
-
-    &:hover,
-    &:focus {
-      color: #fff !important;
-      background: transparent !important;
-
-      &::after {
-        width: calc(100% - 1.9rem);
-        left: 0.95rem;
-      }
-    }
-
-    &.active {
-      color: #fff !important;
-      font-weight: 600;
-
-      &::after {
-        width: calc(100% - 1.9rem);
-        left: 0.95rem;
-        background: $brand-accent;
-      }
-    }
-  }
-}
-
-/* Sous-titre dans la navbar */
-.navbar-title .navbar-subtitle,
-.navbar-brand .navbar-subtitle,
-.navbar .navbar-subtitle {
-  display: block;
-  font-size: 0.625rem;
-  font-weight: 300;
-  letter-spacing: 0.06em;
-  opacity: 0.7;
-  margin-top: 0.25rem;
-  line-height: 1.3;
-  text-transform: none;
-  color: rgba(255, 255, 255, 0.85);
-}
-
-/* Search button raffiné */
-.navbar .aa-DetachedSearchButton,
-.navbar #quarto-search button {
-  background: rgba(255, 255, 255, 0.08) !important;
-  border: 1px solid rgba(255, 255, 255, 0.12) !important;
-  color: rgba(255, 255, 255, 0.85) !important;
-  border-radius: 8px !important;
-  padding: 0.45rem 0.65rem !important;
-  margin-left: 0.5rem;
-  transition: all 200ms ease;
-
-  &:hover {
-    background: rgba(255, 255, 255, 0.14) !important;
-    border-color: rgba(255, 255, 255, 0.22) !important;
-    color: #fff !important;
-  }
-
-  svg, .bi {
-    width: 16px;
-    height: 16px;
-    opacity: 0.9;
-  }
-}
-
-/* Toggler mobile */
-.navbar .navbar-toggler {
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  color: #fff;
-  padding: 0.4rem 0.55rem;
-  border-radius: 6px;
-  transition: background 200ms ease;
-
-  &:hover {
-    background: rgba(255, 255, 255, 0.08);
-  }
-
-  &:focus {
-    box-shadow: 0 0 0 3px rgba($brand-accent, 0.3);
-  }
-}
-
-/* Sous-titre nav (legacy) */
-.nav-subtitle {
-  font-size: 0.75em;
-  opacity: 0.85;
-  font-weight: 400;
-}
-
-/* ============================================================
-   Title Banner
-   ============================================================ */
-
-.quarto-title-banner {
-  background: linear-gradient(135deg, $brand-primary 0%, #0c2e42 100%);
-  color: rgba(255, 255, 255, 0.92);
-  margin-bottom: 2rem;
-  padding-block: 3rem;
-
-  .title {
-    color: #fff;
-    font-weight: 700;
-  }
-}
-
-/* ============================================================
-   Liens, boutons
-   ============================================================ */
+::selection { background: rgba($rv-green, 0.18); }
 
 a {
-  color: $brand-primary;
-  text-decoration-color: rgba($brand-primary, 0.3);
-  text-underline-offset: 3px;
+  color: $rv-green;
+  text-underline-offset: 4px;
   text-decoration-thickness: 1px;
-  transition: color 200ms ease, text-decoration-color 200ms ease;
-
-  &:hover {
-    color: $brand-primary-dark;
-    text-decoration-color: $brand-primary-dark;
-  }
 }
 
-b, strong {
-  color: $brand-ink;
-  font-weight: 600;
-}
-
-.btn-primary {
-  color: #fff;
-  background-color: $brand-primary;
-  border-color: $brand-primary;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-  padding: 0.625rem 1.25rem;
-  border-radius: 8px;
-  transition: all 200ms ease;
-
-  &:hover {
-    background-color: $brand-primary-dark;
-    border-color: $brand-primary-dark;
-    transform: translateY(-1px);
-    box-shadow: 0 4px 12px rgba($brand-primary, 0.25);
-  }
-}
-
-.page-link {
-  color: $brand-primary;
-
-  &:hover {
-    color: #fff;
-    background-color: $brand-primary;
-    border-color: $brand-primary;
-    z-index: 2;
-  }
-}
-
-.page-item.active .page-link {
-  color: #fff;
-  background-color: $brand-primary;
-  border-color: $brand-primary;
-  z-index: 3;
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid $rv-green;
+  outline-offset: 4px;
 }
 
 /* ============================================================
-   Listings (cartes de blog/projets)
+   En-tête : titre de revue, puis barre de rubriques.
+   Il défile avec la page (pas de barre fixe), d'où la remise
+   à zéro du décalage que Quarto applique au body.
    ============================================================ */
 
-div.quarto-post {
-  border: 1px solid $brand-border;
-  border-radius: 12px;
-  padding: 1.25rem;
-  background: $brand-bg;
-  transition: transform 250ms ease, box-shadow 250ms ease, border-color 250ms ease;
+body.nav-fixed { padding-top: 0 !important; }
 
-  &:hover {
-    transform: translateY(-3px);
-    border-color: rgba($brand-primary, 0.3);
-    box-shadow: 0 12px 28px -10px rgba(15, 23, 42, 0.15);
-  }
-
-  .listing-categories .listing-category {
-    color: $brand-primary;
-    border: 1px solid $brand-border;
-    background: $brand-bg-soft;
-    border-radius: 999px;
-    font-size: 0.7em;
-    padding: 0.2em 0.7em;
-    font-weight: 500;
-  }
-
-  .thumbnail img {
-    object-fit: cover;
-    max-height: 200px;
-    width: 100%;
-    border-radius: 8px;
-  }
-
-  .listing-title {
-    color: $brand-ink;
-    font-weight: 600;
-    line-height: 1.3;
-    margin-top: 0.75rem;
-  }
-
-  .listing-date {
-    color: $brand-muted;
-    font-size: 0.8125rem;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-  }
+#quarto-header.fixed-top {
+  position: static;
+  transform: none !important;
 }
 
-.quarto-listing-category.category-cloud {
-  font-size: 0.55em;
+#quarto-header .navbar {
+  max-width: $rv-width;
+  margin: 0 auto;
+  padding: 32px $rv-gutter 0;
+  background: $rv-paper;
+  border: 0;
 }
 
-/* ============================================================
-   Code blocks
-   ============================================================ */
-
-pre.sourceCode {
-  border: 1px solid $brand-border;
-  border-radius: 10px;
-  padding: 1.1rem 1.25rem;
-  background-color: $brand-bg-soft;
-  font-size: 0.875rem;
-  line-height: 1.6;
-  overflow-x: auto;
-}
-
-code {
-  background-color: rgba($brand-primary, 0.06);
-  color: $brand-primary-dark;
-  padding: 0.15em 0.4em;
-  border-radius: 4px;
-  font-size: 0.875em;
-  font-weight: 500;
-}
-
-pre.sourceCode code {
-  background-color: transparent;
-  color: inherit;
+#quarto-header .navbar-container {
+  display: flex;
+  flex-wrap: wrap !important;
+  align-items: center;
   padding: 0;
+  max-width: none;
 }
+
+#quarto-header .navbar-brand-container {
+  order: 0;
+  flex: 0 0 100%;
+  max-width: 100%;
+  margin: 0 !important;
+}
+
+#quarto-header .navbar-brand {
+  display: block;
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  white-space: normal;
+}
+
+#quarto-header .navbar-title {
+  display: block;
+  font-family: $font-family-serif;
+  font-weight: 500;
+  font-size: clamp(2.125rem, 4.4vw, 3.25rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: $rv-ink;
+}
+
+#quarto-header .navbar-subtitle {
+  display: block;
+  margin: 10px 0 20px;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.125rem;
+  line-height: 1.35;
+  letter-spacing: 0;
+  color: $rv-muted;
+}
+
+/* Sur l'accueil, le nom prend toute sa place */
+body.rv-accueil #quarto-header .navbar { padding-top: 44px; }
+body.rv-accueil #quarto-header .navbar-title { font-size: clamp(2.75rem, 7.6vw, 6rem); }
+body.rv-accueil #quarto-header .navbar-subtitle { margin: 14px 0 26px; font-size: 1.375rem; }
+
+/* Les rubriques restent visibles à toutes les largeurs : pas de menu replié */
+#quarto-header .navbar-toggler { display: none; }
+
+#quarto-header .navbar-collapse {
+  display: flex !important;
+  flex: 1 1 0;
+  order: 1;
+  align-self: stretch;
+  height: auto !important;
+  border-top: 3px solid $rv-ink;
+  border-bottom: 1px solid $rv-ink;
+}
+
+#quarto-header #quarto-search {
+  order: 2;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  border-top: 3px solid $rv-ink;
+  border-bottom: 1px solid $rv-ink;
+}
+
+#quarto-header .quarto-navbar-tools { display: none; }
+
+#quarto-header .navbar-nav {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  column-gap: 32px;
+  margin: 0 !important;
+  max-height: none;
+  overflow: visible;
+}
+
+#quarto-header .nav-link {
+  padding: 11px 0;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: $rv-ink;
+
+  &:hover,
+  &.active {
+    color: $rv-green;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    text-decoration-thickness: 1px;
+  }
+
+  &.active { text-decoration-thickness: 2px; }
+}
+
+#quarto-header .aa-DetachedSearchButton {
+  min-width: 44px;
+  min-height: 44px;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+  color: $rv-ink;
+}
+
+#quarto-header .aa-DetachedSearchButtonIcon,
+#quarto-header .aa-SubmitIcon { color: $rv-ink; }
 
 /* ============================================================
-   Tables
+   Pied de page
    ============================================================ */
 
-table {
-  font-size: 0.95rem;
-  border-collapse: separate;
-  border-spacing: 0;
-}
-
-table thead th {
-  background: $brand-bg-soft;
-  color: $brand-ink;
-  font-weight: 600;
-  border-bottom: 2px solid $brand-border;
-}
-
-table tbody td {
-  border-bottom: 1px solid $brand-border;
-}
-
-/* ============================================================
-   Title meta (date, auteur)
-   ============================================================ */
-
-.quarto-title-meta-contents {
-  color: $brand-primary;
-}
-
-/* ============================================================
-   Callouts
-   ============================================================ */
-
-.callout {
-  border-left-width: 4px;
-  border-radius: 8px;
-  padding: 1.25rem 1.5rem;
-  margin: 1.75rem 0;
-  background: $brand-bg-soft;
-}
-
-.callout-title {
-  font-weight: 600;
-  margin-bottom: 0.5rem;
-  color: $brand-ink;
-}
-
-/* ============================================================
-   Mermaid
-   ============================================================ */
-
-.mermaid {
-  background: $brand-bg-soft;
-  padding: 1.5rem;
-  border-radius: 10px;
-  border: 1px solid $brand-border;
-  margin: 2rem 0;
-}
-
-/* ============================================================
-   Footer
-   ============================================================ */
-
-.nav-footer,
-footer.footer {
-  background: $brand-bg-soft;
-  border-top: 1px solid $brand-border;
-  padding-block: 2rem;
-  color: $brand-muted;
+footer.footer .nav-footer {
+  max-width: $rv-width;
+  margin: 0 auto;
+  padding: 24px $rv-gutter;
+  border-top: 0;
+  background: $rv-paper;
+  color: $rv-muted;
   font-size: 0.875rem;
 
-  a {
-    color: $brand-muted;
-    transition: color 200ms ease;
+  p { margin: 0; }
+  a, .nav-link { color: $rv-ink; }
+  a:hover { color: $rv-green; }
 
-    &:hover {
-      color: $brand-primary;
-    }
-  }
-
-  .nav-footer-center p {
-    margin: 0;
-  }
-
-  .footer-items {
-    display: flex;
-    gap: 0.75rem;
-    align-items: center;
-
-    .nav-link {
-      color: $brand-muted !important;
-      padding: 0.4rem !important;
-      border-radius: 8px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 36px;
-      height: 36px;
-
-      &:hover {
-        color: $brand-primary !important;
-        background: rgba($brand-primary, 0.08);
-      }
-
-      i {
-        font-size: 1.05rem;
-      }
-    }
-  }
+  .nav-footer-left { flex: 1 1 auto; text-align: left; padding: 0; }
+  .nav-footer-center { display: none; }
+  .nav-footer-right { flex: 0 0 auto; padding: 0; }
+  .nav-link { min-width: 44px; min-height: 44px; display: flex; align-items: center; justify-content: center; }
 }
+
+body:not(.rv-bandeau) footer.footer .nav-footer { border-top: 1px solid $rv-ink; margin-top: 64px; }
 
 /* ============================================================
-   Hero / about heading sur la home
+   Pages en pleine largeur (accueil, à propos, services, contact,
+   blog, projets)
    ============================================================ */
 
-#hero-heading {
-  text-align: center;
-  padding-block: 1.5rem 2rem;
+body.rv-page #quarto-content { display: block !important; }
 
-  img {
-    max-width: 100%;
-    height: auto;
-    filter: drop-shadow(0 12px 24px rgba(2, 52, 117, 0.08));
+body.rv-page main.content {
+  max-width: $rv-width;
+  margin: 0 auto !important;
+  padding: 0 $rv-gutter;
+}
+
+body.rv-page #quarto-margin-sidebar,
+body.rv-sans-titre #title-block-header { display: none; }
+
+body.rv-page #title-block-header {
+  margin: 0;
+  padding: 44px 0 36px;
+  border: 0;
+
+  .title { margin: 0; }
+  .quarto-title-meta { display: none; }
+
+  .description {
+    max-width: 60ch;
+    margin: 14px 0 0;
+    color: $rv-muted;
+    font-size: 1.125rem;
   }
 }
 
-/* Marquee about (template) */
-.quarto-about-marquee {
-  border-radius: 16px;
-  overflow: hidden;
-  background: linear-gradient(180deg, $brand-bg 0%, $brand-bg-soft 100%);
+h1.title,
+.rv-titre {
+  margin: 0;
+  font-weight: 400;
+  font-size: clamp(2.25rem, 4.6vw, 3.625rem);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
 }
 
-/* ============================================================
-   Table des matieres (marge droite) - police plus compacte
-   ============================================================ */
+/* ---- Sections séparées par un filet ---- */
 
-#TOC,
-nav[role="doc-toc"] {
-  font-size: 0.75rem;
+.rv-section {
+  padding: 28px 0 64px;
+  border-top: 1px solid $rv-ink;
+
+  > h2 {
+    margin: 0 0 32px;
+    padding: 0;
+    border: 0;
+    font-weight: 400;
+    font-size: clamp(1.875rem, 3.4vw, 2.5rem);
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+  }
+}
+
+.rv-section--forte { border-top-width: 3px; }
+
+.rv-ouverture { padding: 44px 0 56px; }
+
+.rv-chapo {
+  max-width: 62ch;
+  margin: 20px 0 0;
+  font-family: $font-family-serif;
+  font-size: 1.375rem;
   line-height: 1.45;
+  color: $rv-text;
 }
 
-#TOC .nav-link,
-#TOC ul > li > a,
-nav[role="doc-toc"] .nav-link,
-nav[role="doc-toc"] ul > li > a {
-  font-size: 0.75rem;
+.rv-prose {
+  max-width: 68ch;
+  color: $rv-text;
+  font-size: 1.0625rem;
+
+  p { margin: 0 0 1.1em; }
 }
 
-#TOC .toc-title,
-#toc-title {
-  font-size: 0.8rem;
+.rv-meta {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: $rv-muted;
 }
 
-/* ============================================================
-   Misc cleanup
-   ============================================================ */
+/* ---- Grilles ---- */
 
-p3 { opacity: 0 !important; }
+.rv-colonnes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+}
 
-/* Search bar */
-.aa-DetachedSearchButton {
-  background: rgba(255, 255, 255, 0.1) !important;
-  border-color: rgba(255, 255, 255, 0.15) !important;
-  color: rgba(255, 255, 255, 0.9) !important;
-  border-radius: 8px;
+.rv-colonnes__principal { flex: 999 1 560px; min-width: 0; }
+.rv-colonnes__marge { flex: 1 1 320px; min-width: 0; }
 
-  &:hover {
-    background: rgba(255, 255, 255, 0.15) !important;
+@media (max-width: 640px) {
+  .rv-colonnes__principal,
+  .rv-colonnes__marge { flex-basis: 100%; }
+}
+
+.rv-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 40px 32px;
+
+  h3 {
+    margin: 0 0 10px;
+    font-family: $font-family-sans-serif;
+    font-size: 1.0625rem;
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: 0;
+  }
+
+  p { margin: 0; color: $rv-text; }
+}
+
+.rv-grille--large {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 48px;
+}
+
+.rv-grille h3.rv-serif {
+  font-family: $font-family-serif;
+  font-weight: 500;
+  font-size: 1.75rem;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+}
+
+.rv-liste {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9375rem;
+  color: $rv-text;
+
+  li {
+    margin: 0;
+    padding: 8px 0;
+    border-top: 1px solid $rv-rule;
   }
 }
 
-/* ============================================================
-   Responsive
-   ============================================================ */
+.rv-grille .rv-note {
+  margin-top: 16px;
+  font-size: 0.875rem;
+  color: $rv-muted;
+}
 
-@media (max-width: 768px) {
-  body {
-    font-size: 1rem;
+/* Liens-titres : encre, soulignés au survol */
+.rv-lien,
+.rv-titre a,
+.rv-recent a,
+.rv-serif a {
+  color: $rv-ink;
+  text-decoration: none;
+
+  &:hover { color: $rv-green; text-decoration: underline; text-decoration-thickness: 1px; }
+}
+
+.rv-suite {
+  display: inline-block;
+  padding: 16px 0;
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover { text-decoration: underline; }
+}
+
+/* ---- Accueil : article à la une et publications ---- */
+
+.rv-figure {
+  margin: 28px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid $rv-ink;
+
+  svg { display: block; width: 100%; height: auto; font-family: $font-family-sans-serif; }
+
+  figcaption {
+    margin: 0 0 10px;
+    text-align: left;
+    font-size: 0.875rem;
+    color: $rv-muted;
+
+    strong { display: block; font-size: 1rem; color: $rv-ink; }
+  }
+}
+
+.rv-figure__source { margin: 8px 0 0; font-size: 0.8125rem; color: $rv-muted; }
+
+.rv-rubrique {
+  margin: 0;
+  padding: 0 0 12px;
+  border-bottom: 1px solid $rv-ink;
+  font-family: $font-family-sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.rv-recent {
+  padding: 20px 0;
+  border-bottom: 1px solid $rv-rule;
+
+  h3 { margin: 0 0 6px; font-size: 1.4375rem; line-height: 1.22; }
+  p { margin: 0; font-size: 0.875rem; color: $rv-muted; }
+}
+
+/* ---- Boutons ---- */
+
+.rv-bouton {
+  display: inline-block;
+  padding: 14px 26px;
+  border: 1px solid $rv-green;
+  background: $rv-green;
+  color: $rv-paper;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+
+  &:hover { background: darken($rv-green, 5%); color: $rv-paper; text-decoration: underline; }
+}
+
+.rv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: 28px; }
+
+/* ---- Bandeau de contact, pleine largeur ---- */
+
+.rv-contact {
+  padding: 56px 0;
+  background: $rv-green;
+  color: $rv-paper;
+  box-shadow: 0 0 0 100vmax $rv-green;
+  clip-path: inset(0 -100vmax);
+
+  &__contenu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
   }
 
-  #quarto-document-content {
+  &__texte { flex: 1 1 420px; }
+
+  @media (max-width: 520px) { &__texte { flex-basis: 100%; } }
+
+  h2 {
+    margin: 0 0 12px;
+    padding: 0;
+    border: 0;
+    font-weight: 400;
+    font-size: clamp(1.875rem, 3.4vw, 2.5rem);
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+    color: $rv-paper;
+  }
+
+  p { max-width: 56ch; margin: 0; color: $rv-on-green; }
+
+  .rv-bouton {
+    background: $rv-paper;
+    border-color: $rv-paper;
+    color: $rv-green;
+  }
+
+  a:focus-visible { outline-color: $rv-paper; }
+}
+
+/* ---- À propos ---- */
+
+.rv-portrait {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+}
+
+.rv-parcours {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 6px 32px;
+  padding: 24px 0;
+  border-top: 1px solid $rv-rule;
+
+  &:first-of-type { padding-top: 0; border-top: 0; }
+
+  h3 { margin: 0 0 4px; font-size: 1.625rem; }
+  p { max-width: 68ch; margin: 10px 0 0; color: $rv-text; }
+  .rv-meta { margin: 0; color: $rv-muted; }
+
+  @media (max-width: 640px) { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---- Contact ---- */
+
+.rv-champ {
+  margin-bottom: 20px;
+
+  label { display: block; margin-bottom: 6px; font-weight: 600; font-size: 0.9375rem; }
+
+  input, select, textarea {
+    display: block;
     width: 100%;
+    min-height: 48px;
+    padding: 11px 12px;
+    border: 1px solid #857E6C;
+    border-radius: 0;
+    background: #FFFDF7;
+    color: $rv-ink;
+    font: inherit;
   }
 
-  .navbar {
-    padding-block: 0.625rem;
+  ::placeholder { color: #6E6858; opacity: 1; }
+}
 
-    .navbar-title {
-      font-size: 0.95rem;
-    }
+.rv-champs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 0 20px;
+}
 
-    .navbar-subtitle {
-      font-size: 0.5625rem;
-    }
-  }
+.rv-coordonnees {
+  margin: 0 0 36px;
 
-  .quarto-title-banner {
-    padding-block: 2rem;
-  }
+  dt { margin-top: 16px; font-size: 0.875rem; font-weight: 400; color: $rv-muted; }
+  dd { margin: 0; overflow-wrap: anywhere; }
 }
 
 /* ============================================================
-   Imports — pages spécifiques
+   Listes Quarto : blog
    ============================================================ */
 
-@import "_home";
-@import "_contact";
-@import "_services";
+body.rv-page .quarto-listing { margin: 0; padding: 0; }
+
+.quarto-listing-default {
+  border-top: 1px solid $rv-ink;
+}
+
+/* Vignette vide quand un article n'a pas d'image */
+.quarto-post .listing-item-img-placeholder { display: none; }
+
+div.quarto-post.quarto-post {
+  display: flex;
+  flex-direction: row;
+  gap: 32px;
+  margin: 0;
+  padding: 28px 0;
+  border: 0;
+  border-bottom: 1px solid $rv-rule;
+
+  .body { order: 1 !important; flex: 1 1 0; min-width: 0; }
+
+  .thumbnail {
+    order: 3 !important;
+    flex: 0 0 240px;
+    max-width: 240px;
+    margin: 0;
+    padding: 0;
+
+    img { width: 100%; height: 150px; object-fit: cover; border: 1px solid $rv-rule; }
+  }
+
+  .body .listing-title.listing-title { margin: 0 0 8px; font-size: clamp(1.5rem, 2.6vw, 1.875rem); }
+  .listing-title a, .listing-description a, .metadata a { color: inherit; text-decoration: none; }
+  .listing-title a:hover { color: $rv-green; text-decoration: underline; }
+  .listing-description { margin: 0 0 10px; color: $rv-text; p { margin: 0; } }
+  .metadata { order: 0 !important; flex: 0 0 130px; margin: 6px 0 0; padding: 0; font-size: 0.875rem; color: $rv-muted; }
+
+  @media (max-width: 767px) {
+    flex-direction: column;
+    gap: 6px;
+
+    .thumbnail { display: none; }
+    .metadata { flex-basis: auto; margin: 0; }
+    .body { flex-basis: auto; }
+  }
+}
+
+.listing-actions-group { margin-bottom: 20px; }
+
+.listing-actions-group .form-control,
+.listing-actions-group .form-select,
+.listing-actions-group .input-group-text {
+  min-height: 44px;
+  border-color: #857E6C;
+  background-color: #FFFDF7;
+  color: $rv-ink;
+}
+
+/* ============================================================
+   Listes Quarto : projets
+   ============================================================ */
+
+.rv-filtres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 28px;
+  margin-bottom: 36px;
+  border-top: 1px solid $rv-ink;
+  border-bottom: 1px solid $rv-rule;
+
+  button {
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: $rv-ink;
+    font-size: 0.9375rem;
+    font-weight: 500;
+
+    &:hover, &[aria-pressed="true"] { color: $rv-green; text-decoration: underline; text-underline-offset: 6px; }
+    &[aria-pressed="true"] { text-decoration-thickness: 2px; }
+  }
+}
+
+body.rv-projets .quarto-listing .list.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
+  gap: 56px 48px;
+}
+
+body.rv-projets .g-col-1 { grid-column: auto; }
+
+body.rv-projets .quarto-grid-item.card {
+  height: 100%;
+  border: 0;
+  background: none;
+  box-shadow: none;
+
+  .card-img-top { margin: 0; }
+  .card-img-top img { width: 100%; border: 1px solid $rv-rule; object-fit: cover; }
+  .card-body { padding: 18px 0 0; }
+  .listing-title { margin: 0 0 10px; font-size: 1.75rem; }
+  .listing-description { color: $rv-text; }
+  .card-text { font-size: 1rem; }
+
+  .listing-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 16px;
+    margin-top: 12px;
+  }
+
+  .listing-category {
+    padding: 0;
+    border: 0;
+    color: $rv-muted;
+    font-size: 0.875rem;
+    text-transform: none;
+  }
+}
+
+.quarto-grid-link { color: inherit; text-decoration: none; }
+.quarto-grid-link:hover .listing-title { color: $rv-green; text-decoration: underline; text-decoration-thickness: 1px; }
+
+/* ============================================================
+   Articles
+   ============================================================ */
+
+/* Texte et table des matières calés sur la largeur de l'en-tête */
+body:not(.rv-page):not(.quarto-dashboard) #quarto-content {
+  width: calc(100% - 48px);
+  max-width: $rv-width - 2 * $rv-gutter;
+  margin: 0 auto;
+  padding: 0;
+
+  @media (min-width: 992px) {
+    display: flex !important;
+    gap: 56px;
+
+    > main.content { flex: 1 1 0; min-width: 0; margin: 0; padding: 44px 0 0; }
+    > #quarto-margin-sidebar { order: 2; flex: 0 0 240px; align-self: flex-start; padding: 44px 0 0; }
+  }
+
+  @media (max-width: 991.98px) {
+    display: block !important;
+
+    > main.content { padding: 32px 0 0; }
+    > #quarto-margin-sidebar { display: none; }
+  }
+}
+
+#title-block-header {
+  .subtitle {
+    margin: 14px 0 0;
+    font-family: $font-family-serif;
+    font-style: italic;
+    font-size: 1.375rem;
+    line-height: 1.35;
+    color: $rv-muted;
+  }
+
+  .description { color: $rv-text; }
+
+  .quarto-title-meta { margin-top: 24px; padding: 14px 0; border-top: 1px solid $rv-ink; }
+  .quarto-title-meta-heading { font-size: 0.8125rem; text-transform: none !important; color: $rv-muted; opacity: 1; }
+
+  .quarto-category {
+    padding: 0;
+    margin-right: 16px;
+    border: 0;
+    font-size: 0.875rem;
+    text-transform: none;
+    opacity: 1;
+    color: $rv-muted;
+    a { color: inherit; text-decoration: none; }
+  }
+}
+
+body:not(.rv-page) main.content {
+  font-size: 1.0625rem;
+
+  h2 { margin-top: 2.6rem; padding: 14px 0 0; border: 0; border-top: 1px solid $rv-ink; font-weight: 400; font-size: 2rem; }
+  h3 { margin-top: 2.2rem; font-size: 1.5rem; }
+  h4 { margin-top: 1.8rem; font-size: 1.25rem; }
+  hr { border-color: $rv-rule; opacity: 1; }
+  blockquote { padding: 0 0 0 1.5rem; border-left: 1px solid $rv-ink; color: $rv-text; font-family: $font-family-serif; font-size: 1.1875rem; }
+  figcaption { color: $rv-muted; }
+  .math.display, mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
+}
+
+#quarto-margin-sidebar {
+  font-size: 0.8125rem;
+
+  #toc-title { font-family: $font-family-sans-serif; font-size: 0.875rem; font-weight: 600; }
+  .nav-link { color: $rv-muted; border-left-color: $rv-rule !important; }
+  .nav-link.active { color: $rv-green !important; border-left-color: $rv-green !important; }
+}
+
+pre.sourceCode,
+div.sourceCode {
+  background: $rv-tint;
+  border: 0;
+  border-radius: 0;
+}
+
+pre.sourceCode { padding: 16px 20px; font-size: 0.875rem; line-height: 1.6; }
+
+code { font-size: 0.875em; }
+p code:not(.sourceCode), li code:not(.sourceCode), td code:not(.sourceCode) {
+  padding: 0.1em 0.3em;
+  background: $rv-tint;
+  color: $rv-ink;
+}
+
+.table {
+  --bs-table-bg: transparent;
+  font-size: 0.9375rem;
+  border-top: 1px solid $rv-ink;
+  border-bottom: 1px solid $rv-ink;
+
+  > thead th { border-bottom: 1px solid $rv-ink; font-weight: 600; }
+  > tbody > tr > td { border-bottom: 1px solid $rv-rule; }
+
+  /* Un tableau large défile dans son cadre au lieu d'élargir la page */
+  @media (max-width: 767.98px) { display: block; overflow-x: auto; }
+}
+
+.callout.callout {
+  margin: 1.75rem 0;
+  border: 1px solid $rv-rule;
+  border-radius: 0;
+  background: $rv-tint;
+}
+
+.btn { border-radius: 0; }
+.btn-success { background: $rv-green; border-color: $rv-green; }
+
+.page-link { color: $rv-green; }
+
+/* CV : le partiel garde ses propres styles, il sert aussi à générer le PDF */
 @import "_cv";
-@import "_projects";
