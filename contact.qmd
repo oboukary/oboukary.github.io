@@ -1,9 +1,11 @@
 ---
+# Bloc-titre masqué (rv-sans-titre) : le h1 visible est dans le contenu
+title: "Contact"
 pagetitle: "Contact"
 comments: false
 toc: false
 page-layout: full
-body-class: page-contact
+body-classes: "rv-page rv-sans-titre"
 ---
 
 

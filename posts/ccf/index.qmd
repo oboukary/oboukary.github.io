@@ -17,6 +17,7 @@ format:
 
 ### Qu'est-ce que le CCF ? L'intuition d'abord
 
+
 La réglementation bancaire est peuplée d'acronymes obscurs, mais celui-ci recouvre une idée simple et puissante : **mesurer la probabilité qu'une promesse d'argent se transforme en une dette réelle**. Le *Credit Conversion Factor* (CCF), traduit en français par *facteur de conversion en équivalent crédit*, est l'outil qui permet cette traduction.
 
 Pour le comprendre, il faut distinguer les deux natures d'exposition au risque d'une banque.

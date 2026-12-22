@@ -1,8 +1,11 @@
 ---
 comments: false
 nav: false
-pagetitle: "About"
+# Bloc-titre masqué (rv-sans-titre) : le h1 visible est dans le contenu
+title: "À propos"
+pagetitle: "À propos"
 page-layout: full
+body-classes: "rv-page rv-sans-titre rv-bandeau"
 toc: false
 ---
 

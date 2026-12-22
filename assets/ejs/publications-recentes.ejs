@@ -1,0 +1,8 @@
+```{=html}
+<% for (const item of items) { %>
+<article class="rv-recent" <%= metadataAttrs(item) %>>
+<h3 class="no-anchor"><a href="<%- item.path %>"><%= item.title %></a></h3>
+<p><%= item.date %></p>
+</article>
+<% } %>
+```

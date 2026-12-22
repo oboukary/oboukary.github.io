@@ -6,15 +6,14 @@ lang: fr
 language: 
   title-block-author-single: "Auteur"
 website:
-  title: "Boukary Ouedraogo<span class='navbar-subtitle'>Consultant Data & Analytics – Finance, Économie, Risque & Décision</span>"
+  title: "Boukary Ouedraogo"
   favicon: assets/svg/favicon.svg
   page-navigation: false
   site-url: "https://oboukary.github.io/"
   description: "Bienvenue sur mon site personnel. Je suis Boukary Ouedraogo,passionné de la data science et ses applications business à forte value ajoutée. Explorez mes projets, articles de blog et plus encore !"
   
   page-footer:
-    left: '<p>Copyright &copy; <script>document.write(new Date().getFullYear())</script> </p>'
-    center: "Site crée par Boukary Ouedraogo avec ❤️, [Quarto](https://quarto.org/) et <img width='20' height='20' src='https://img.icons8.com/fluency/48/r-project.png' alt='r-project'/>"
+    left: '<p>&copy; <script>document.write(new Date().getFullYear())</script> Boukary Ouedraogo. Site créé avec Quarto et R.</p>'
     right:
       - icon: github
         href: https://github.com/oboukary/
@@ -25,10 +24,11 @@ website:
   
   
   navbar:
-    pinned: true
+    pinned: false
+    title: "Boukary Ouedraogo<span class='navbar-subtitle'>Consultant Data & Analytics. Finance, économie, risque et décision.</span>"
     right:
       - href: about.qmd
-        text: A propos
+        text: À propos
         
       - text: Mes services
         href: services.qmd
@@ -48,14 +48,14 @@ format:
       body-width: 1000px
       sidebar-width: 250px
       margin-width: 150px
-    theme: [pulse, assets/scss/custom.scss]
+    theme: [default, assets/scss/custom.scss]
     include-in-header:
       - text: |
           <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
           <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/sas.min.js"></script>
           <link rel="preconnect" href="https://fonts.googleapis.com">
           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-          <link href="https://fonts.googleapis.com/css2?family=Arapey:ital@0;1&family=Karla:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+          <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
     highlight-style:  assets/sas-studio.theme
     syntax-definitions:
       -  assets/xml/sas.xml
@@ -65,7 +65,7 @@ format:
     
     link-external-icon: false
     link-external-newwindow: true
-    link-external-filter: '^(?:http:|https:)\/\.oboukary.github\.io\/**'
+    link-external-filter: '^(?:http:|https:)\/\/oboukary\.github\.io\/'
     citations-hover: true
     footnotes-hover: true
     toc: false

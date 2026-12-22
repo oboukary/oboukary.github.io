@@ -1,47 +1,30 @@
 ---
-title: ""
+# Bloc-titre masqué (rv-sans-titre) : le h1 visible est dans le contenu
+title: "Accueil"
+pagetitle: "Accueil"
 listing:
-
-  - id: posts
+  - id: publications
     contents: posts/**/*/index.qmd
-    type: grid
-    fields: [image, date, title]
+    template: assets/ejs/publications-recentes.ejs
+    # L'article à la une est déjà présenté à gauche
+    exclude:
+      title: "Du Modèle de Vasicek*"
     sort: "date desc"
-    #categories: cloud
-    sort-ui: false
-    filter-ui: false
-    page-size: 3
-     
+    date-format: "D MMMM YYYY"
+    max-items: 4
 page-layout: full
-title-block-banner: false
+body-classes: "rv-page rv-accueil rv-sans-titre rv-bandeau"
 comments: false
 toc: false
-about:
-  template: marquee
-  links:
-    - icon: envelope
-      text: Email
-      href: mailto:bo.ouedraogo7@gmail.com
-    - icon: github
-      text: GitHub
-      href: https://github.com/oboukary
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/oboukary/  
 ---
 
-::: {#hero-heading}
-<p align="center">
-  <img src="assets/svg/welcome.svg" width="750" />
-</p>
+```{=html}
+{{< include assets/html/accueil-une.html >}}
+```
 
+::: {#publications}
 :::
 
-------------------------------------------------------------------------
-
-## Publications récentes 
-
-::: {#posts}
-:::
-
-------------------------------------------------------------------------
+```{=html}
+{{< include assets/html/accueil-suite.html >}}
+```
